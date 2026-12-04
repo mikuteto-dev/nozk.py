@@ -1,7 +1,7 @@
 # Agent Usage Guide
 
 Operational rules and pitfalls for AI agents using `nozk.py` (import name `nozk`).
-For the complete API surface (methods, parameters, models, and exceptions), see [`docs/reference.md`](./reference.md).
+For the complete API surface (methods, parameters, models, and exceptions), see the auto-generated [API Reference](reference/client.md) (or `src/nozk/` directly).
 
 ## Core Contracts
 

@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Instructions for AI coding agents modifying this repository (`nozk.py`).
-For agents *using* this library in external projects, see [`docs/agent-guide.md`](./docs/agent-guide.md) and [`docs/reference.md`](./docs/reference.md).
+For agents *using* this library in external projects, see [`docs/agent-guide.md`](./docs/agent-guide.md) and the auto-generated docs site (`mkdocs.yml`).
 
 ## Source of Truth for Architecture
 
@@ -30,5 +30,5 @@ uv run pytest -m contract
 2. **Sync / Async Symmetry**: Any public method added or changed on `NozkClient`, `CryptoResource`, or `MeResource` must have an exact signature mirror on `AsyncNozkClient`, `AsyncCryptoResource`, or `AsyncMeResource`.
 3. **No Implicit State Machines**: Do not add client-side caches, hidden retry loops, or mutable state on client/transport instances.
 4. **No Type Ignores**: Keep `pyright` (`strict` mode) at 0 errors without `# type: ignore` or `# pyright: ignore`.
-5. **Single Source of Truth for Docs**: Keep API signatures, models, and error codes updated in `docs/reference.md` without duplicating full schemas elsewhere.
+5. **Single Source of Truth for Docs**: API reference pages are auto-generated from docstrings and type annotations via `mkdocstrings`. Keep docstrings accurate and verify with `uv run --group docs mkdocs build --strict` when changing public APIs or docs.
 6. **Never Commit Secrets**: Never store `NOZK_API_KEY` values in repository files, tests, or fixtures.

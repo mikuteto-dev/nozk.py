@@ -31,7 +31,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://github.com/mikuteto-dev/nozk.py"
 Repository = "https://github.com/mikuteto-dev/nozk.py"
-Documentation = "https://github.com/mikuteto-dev/nozk.py/blob/main/docs/reference.md"
+Documentation = "https://mikuteto-dev.github.io/nozk.py/"
 Issues = "https://github.com/mikuteto-dev/nozk.py/issues"
 
 [dependency-groups]
@@ -40,6 +40,10 @@ dev = [
     "pytest>=8.3",
     "pytest-asyncio>=0.24",
     "ruff>=0.8",
+]
+docs = [
+    "mkdocs-material>=9.6",
+    "mkdocstrings[python]>=0.29",
 ]
 
 [tool.hatch.build.targets.wheel]
