@@ -138,8 +138,8 @@ with NozkClient(on_response=on_response) as client:
 
 ## ドキュメント
 
-- **API リファレンス**: [`docs/reference.md`](./docs/reference.md) — 全メソッド・引数・レスポンスモデル・例外の詳細
-- **AI エージェント向け利用ガイド**: [`docs/agent-guide.md`](./docs/agent-guide.md) — エージェント利用時の制約・注意点・JSON 出力パターン
+- **API リファレンス**: [docs/reference.md](https://github.com/mikuteto-dev/nozk.py/blob/main/docs/reference.md) — 全メソッド・引数・レスポンスモデル・例外の詳細
+- **AI エージェント向け利用ガイド**: [docs/agent-guide.md](https://github.com/mikuteto-dev/nozk.py/blob/main/docs/agent-guide.md) — エージェント利用時の制約・注意点・JSON 出力パターン
 - **Nozk 公式 API ドキュメント**: https://developers.nozk.dev/
 
 ## 開発

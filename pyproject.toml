@@ -8,7 +8,11 @@ version = "0.1.0"
 description = "Clean, typed, stateless Python client (sync & async) for the Nozk MC Public API."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "mikuteto-dev" },
+]
 keywords = ["nozk", "minecraft", "economy", "api", "sdk", "httpx", "pydantic"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -23,6 +27,12 @@ dependencies = [
     "httpx>=0.27,<1.0",
     "pydantic>=2.7,<3.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/mikuteto-dev/nozk.py"
+Repository = "https://github.com/mikuteto-dev/nozk.py"
+Documentation = "https://github.com/mikuteto-dev/nozk.py/blob/main/docs/reference.md"
+Issues = "https://github.com/mikuteto-dev/nozk.py/issues"
 
 [dependency-groups]
 dev = [
